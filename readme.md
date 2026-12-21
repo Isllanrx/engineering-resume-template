@@ -1,5 +1,7 @@
 # Modular Resume Template in LaTeX
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 Structured and modular resume system built with LaTeX, designed for maintainability, scalability and clean document organization.
 
 The project separates layout, styling and content into independent layers, enabling efficient resume customization and long-term maintainability.
@@ -114,4 +116,4 @@ make
 
 # License
 
-This project is available under the MIT License.
+This project is available under the [MITNC-1.0 License](LICENSE).
